@@ -14,7 +14,7 @@ This plugin bridges that gap. It reads your project's `CLAUDE.md`, skills, and M
 | Tracks what you've already seen | No | Yes |
 | Reads your project context | No | Yes |
 | Personalized relevance analysis | No | Yes |
-| Multiple sources (blog, SDK, CLI) | No — CLI only | Yes |
+| Multiple sources (changelog, blog, CLI) | No — CLI only | Yes |
 | Actionable recommendations | No | Yes |
 
 ## What it does
@@ -22,9 +22,9 @@ This plugin bridges that gap. It reads your project's `CLAUDE.md`, skills, and M
 Run `/claude-whats-new:whats-new` in any project. The skill:
 
 1. **Fetches** recent updates from three sources:
-   - [Claude Blog](https://claude.com/blog) — product launches, best practices
-   - [Claude Code releases](https://github.com/anthropics/claude-code/releases) — CLI/harness changes
-   - [Anthropic Python SDK releases](https://github.com/anthropics/anthropic-sdk-python/releases) — API/SDK changes
+   - [Claude Changelog](https://claude.com/changelog) (RSS) — releases across every Claude product, including the API and SDKs
+   - [Claude Blog](https://claude.com/blog) — best practices and longer launch posts
+   - [Claude Code releases](https://github.com/anthropics/claude-code/releases) — version-level CLI/harness changes
 
 2. **Diffs** against what you've already seen (tracks state in `~/.claude-whats-new/last-seen.json`)
 
@@ -66,7 +66,7 @@ Run it whenever you want to catch up. First run shows the last 2 weeks of update
 
 - [Claude Code](https://claude.ai/code)
 - `gh` CLI ([GitHub CLI](https://cli.github.com/)) — authenticated, for fetching release data
-- Internet access (for blog fetching)
+- Internet access (for the changelog feed and blog)
 
 ## How personalization works
 
