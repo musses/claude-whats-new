@@ -19,7 +19,7 @@ This plugin bridges that gap. It reads your project's `CLAUDE.md`, skills, and M
 
 ## What it does
 
-Run `/claude-whats-new:whats-new` in any project. The skill:
+Run `/whats-new:whats-new` in any project. The skill:
 
 1. **Fetches** recent updates from three sources:
    - [Claude Changelog](https://claude.com/changelog) (RSS) — releases across every Claude product, including the API and SDKs
@@ -51,13 +51,13 @@ The same update produces different briefs depending on your project:
 
 ```
 /plugin marketplace add musses/claude-whats-new
-/plugin install claude-whats-new@claude-whats-new
+/plugin install whats-new@whats-new
 ```
 
 ## Usage
 
 ```
-/claude-whats-new:whats-new
+/whats-new:whats-new
 ```
 
 Run it whenever you want to catch up. First run shows the last 2 weeks of updates.

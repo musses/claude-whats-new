@@ -1,0 +1,14 @@
+{
+  "name": "whats-new",
+  "owner": {
+    "name": "musses"
+  },
+  "description": "Personalized briefs on what's new in Claude, read against your own project",
+  "plugins": [
+    {
+      "name": "whats-new",
+      "source": "./",
+      "description": "Stay on top of Claude updates — personalized to your project"
+    }
+  ]
+}

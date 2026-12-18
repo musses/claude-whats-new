@@ -1,6 +1,6 @@
 {
-  "name": "claude-whats-new",
-  "version": "1.1.0",
+  "name": "whats-new",
+  "version": "1.1.1",
   "description": "Stay on top of Claude updates — personalized to your project",
   "author": {
     "name": "Rasmus Savander",
@@ -9,5 +9,10 @@
   "homepage": "https://github.com/musses/claude-whats-new",
   "repository": "https://github.com/musses/claude-whats-new",
   "license": "MIT",
-  "keywords": ["whats-new", "updates", "changelog", "personalized"]
+  "keywords": [
+    "whats-new",
+    "updates",
+    "changelog",
+    "personalized"
+  ]
 }
